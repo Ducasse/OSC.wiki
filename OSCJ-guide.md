@@ -1,5 +1,6 @@
 #Example code of OSCJ basics
 
+```smalltalk
 | log receiver sender  sender |
 
 "the OSCJMonitorPresenter is a simple Spec application that displays received OSC messsages"
@@ -37,3 +38,4 @@ log.
 sender send: '//fader' arguments: { 1. 0.25. 'text' }.
 sender disconnect.
 receiver disconnect.
+```
